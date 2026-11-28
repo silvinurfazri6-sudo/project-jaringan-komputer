@@ -124,7 +124,7 @@ Hasil
 <img width="389" height="131" alt="image" src="https://github.com/user-attachments/assets/89862449-0fc8-4a22-ac8a-503ffa79e5d1" />
 
 
-Project2
+Project1
 <img width="1365" height="553" alt="image" src="https://github.com/user-attachments/assets/a189bae8-c97e-48dd-a5b6-7400cc04605c" />
 PC0
 <img width="700" height="719" alt="image" src="https://github.com/user-attachments/assets/971bd365-84b6-46eb-b632-4d74ed2d235c" />

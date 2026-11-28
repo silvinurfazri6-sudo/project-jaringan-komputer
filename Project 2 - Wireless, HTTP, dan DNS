@@ -1,0 +1,57 @@
+# Project 2 - Wireless, HTTP, dan DNS
+
+## Deskripsi Proyek
+Project 2 merupakan simulasi jaringan komputer menggunakan Cisco Packet Tracer yang membahas jaringan Wireless, layanan HTTP, dan DNS.
+
+## Studi Kasus
+Mempelajari bagaimana komputer dapat terhubung melalui jaringan wireless, mengakses halaman web menggunakan layanan HTTP, serta menggunakan DNS untuk menerjemahkan nama domain menjadi alamat IP.
+
+## Solusi
+Membangun tiga simulasi jaringan menggunakan Cisco Packet Tracer, yaitu:
+1. Jaringan Wireless menggunakan Access Point.
+2. Server HTTP untuk menyediakan halaman web.
+3. Server DNS untuk mengakses website menggunakan nama domain.
+
+## Teknologi dan Perangkat
+- Cisco Packet Tracer
+- PC Client
+- Wireless Access Point
+- Module WMP300N
+- Server
+- Switch 2960
+- HTTP
+- DNS
+
+## Implementasi
+
+### 1. Wireless
+Menghubungkan dua komputer melalui Access Point menggunakan module WMP300N dan konfigurasi IP Address.
+
+### 2. HTTP
+Mengonfigurasi Server sebagai web server, mengaktifkan layanan HTTP, dan membuat halaman web menggunakan index.html.
+
+### 3. DNS
+Mengaktifkan layanan DNS pada server dan menambahkan domain tibandung.com agar website dapat diakses menggunakan nama domain.
+
+## Hasil Proyek
+- Simulasi koneksi jaringan Wireless.
+- Simulasi layanan HTTP.
+- Simulasi layanan DNS.
+
+## Dokumentasi
+Screenshot topologi Wireless, HTTP, DNS, dan hasil pengujian jaringan.
+
+## Cara Menjalankan
+1. Download file Project 2 (.pkt).
+2. Buka Cisco Packet Tracer.
+3. Pilih File → Open.
+4. Pilih file Project 2.
+5. Periksa konfigurasi perangkat.
+6. Jalankan simulasi dan lakukan pengujian.
+
+## Author
+**Silvi Nurfazri**
+
+NIM: 607062500052
+
+D3 Teknik Informatika
